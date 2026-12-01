@@ -1,6 +1,6 @@
 # BASE
 
-Indexes the metadata of all kinds of academically relevant resources - journals, institutional repositories, digital collections etc. - which provide an OAI interface and use OAI-PMH for providing their contents.
+Thu Nov 26 2026 00:00:00 GMT+0100 (heure normale d'Europe centrale)
 
 
 ## SERVICE DESCRIPTION
