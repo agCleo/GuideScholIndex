@@ -6,7 +6,7 @@ Indexes the metadata of all kinds of academically relevant resources - journals,
 ## SERVICE DESCRIPTION
 | Element | Description |
 | :- | :- |
-| Name | BASE |
+| Name | BASE test |
 | Website | https://www.base-search.net/ |
 | Owner | Bielefeld University |
 | Owner type | Public research organization |
