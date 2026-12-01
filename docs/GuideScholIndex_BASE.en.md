@@ -6,6 +6,7 @@ Indexes the metadata of all kinds of academically relevant resources - journals,
 ## SERVICE DESCRIPTION
 | Element | Description |
 | :- | :- |
+| Last update | Thu Nov 26 2026 00:00:00 GMT+0100 (heure normale d'Europe centrale) |
 | Name | BASE |
 | Website | https://www.base-search.net/ |
 | Owner | Bielefeld University |
