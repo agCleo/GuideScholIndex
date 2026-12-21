@@ -2,6 +2,8 @@
 
 The Diamond Discovery Hub (DDH) is one of the services of the European Diamond Capacity Hub (EDCH). The Diamond Discovery Hub (DDH) aims to become a comprehensive registry of Open Access journals without author fees published in Europe by institutions and managed by the scientific community. The DDH is designed to improve the visibility and discoverability of diamond OA journals.
 
+**Last update:** *2026-12-20*
+
 
 ## SERVICE DESCRIPTION
 | Element | Description |
