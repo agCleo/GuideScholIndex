@@ -6,7 +6,7 @@ BASE indexe les métadonnées de toutes sortes de ressources scientifiquement pe
 ## DESCRIPTION DE L'INDEX
 | Element | Description |
 | :- | :- |
-| Nom | BASE |
+| Nom | BASE TEST |
 | Site web | https://www.base-search.net/  |
 | Propriétaire | Université de Bielefeld |
 | Type de propriétaire | Organisme de recherche public |
