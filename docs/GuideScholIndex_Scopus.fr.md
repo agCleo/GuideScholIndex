@@ -2,6 +2,8 @@
 
 Base de données de résumés et de citations permettant de rechercher des articles de revues à comité de lecture dans différents domaines : sciences de la vie, sciences sociales, sciences physiques et sciences de la santé. Elle couvre trois types de sources : collections d'ouvrages, revues et revues professionnelles. Scopus permet également d'effectuer des recherches de brevets dans sa base de données dédiée, Lexis-Nexis.
 
+**Mis à jour :** *2026-12-20*
+
 
 ## DESCRIPTION DE L'INDEX
 | Element | Description |
