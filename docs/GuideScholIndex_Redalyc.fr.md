@@ -2,6 +2,8 @@
 
 Service d'indexation de revues en accès ouvert diamant. Index de qualité et entrepôt de texte intégral. En tant que fournisseur de technologies, Redalyc accompagne les éditeurs dans leur transition numérique afin d'accroître leur maturité technique et leur pérennité. L'un des principaux aspects est, par exemple, l'adoption du format XML JATS, qui simplifie les procédures de soumission et d'intégration des articles dans le système d'indexation Redalyc. Grâce à JATS XML, Redalyc propose des services complémentaires, tels que la visualisation des indicateurs d'utilisation, l'accès aux données ouvertes liées et l'amélioration de la visibilité et de l'impact des revues et de leur contenu.
 
+**Mis à jour :** *2026-12-20*
+
 
 ## DESCRIPTION DE L'INDEX
 | Element | Description |
