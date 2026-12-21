@@ -1,0 +1,4 @@
+# Guide to Scholarly Indexes
+
+- [Home](https://agcleo.github.io/GuideScholIndex/): Introduction to the guide
+- [Reference](https://agcleo.github.io/GuideScholIndex/GuideScholIndex_template_v4/): Template of the indexes' documentation
