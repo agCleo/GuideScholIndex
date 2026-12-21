@@ -2,6 +2,8 @@
 
 The DOAJ (Directory of Open Access Journals) is a community-curated list of peer-reviewed open access journals, maintained by DOAJ Fonden. DOAJ allows for free distribution of journal and article metadata.
 
+**Last update:** *2026-12-20*
+
 
 ## SERVICE DESCRIPTION
 | Element | Description |
