@@ -5,7 +5,7 @@ Le Guide des index académiques est un service du [European Diamond Capacity Hub
 
 Le European Diamond Capacity Hub soutient les éditeurs et les services de publication qui suivent le modèle de l'[Accès Ouvert Diamant](https://edch.eu/diamond-open-access). Le Guide des index académiques est l'un des aspects de ce soutien.
 
-## Que contient le Guide ?
+## Ce que contient le Guide
 Le Guide des index académiques contient des informations détaillées, bien que non exhaustives, au sujet des principaux services qui référencent des publications scientifiques.
 
 Le terme "index" a été choisi comme terme générique, mais peut concrètement renvoyer à une grande variété typologique : entrepôts, répertoires, agrégateurs, etc. Le Guide facilite l'identification et la compréhension de ces différences. 
@@ -26,7 +26,7 @@ Pour les besoins de ce Guide, l'équipe-projet a établi la typologie suivante :
 
 - Agence d'enregistrement d'identifiants pérennes (ex. Crossref, Datacite)
 
-## Comment lire le Guide ?
+## Comment lire le Guide
 Chaque documentation d'index correspond à une page web spécifique qui suit un template unique décrit dans l'onglet [Reference](https://agcleo.github.io/GuideScholIndex/fr/GuideScholIndex_template_v4/).
 
 Le template suit cette structure :
@@ -60,6 +60,12 @@ Le Guide des index académiques existe également en format tableur publiquement
 - [Version en anglais](https://docs.google.com/spreadsheets/d/11fajdAKrVO7XrRreSLAbj1z4M09kODsNq2t4L22Ci5c/edit?usp=drive_link)
 
 - [Version en français](https://docs.google.com/spreadsheets/d/1XqSn5pyssrnMcPkUAyF1Tu2LShjanS5NS23wFEjZ-CE/edit?usp=drive_link)
+
+## Suggestions et signalements de bugs
+
+Suggestions et corrections sont les bienvenues.
+
+Pour les communiquer, vous pouvez soit utiliser l'adresse mail incluse dans le bouton en bas à droite de cette page, ou bien utiliser la fonction de signalement de bug de l'entrepôt GitHub à [https://github.com/agCleo/GuideScholIndex/](https://github.com/agCleo/GuideScholIndex/).
 
 ## Informations supplémentaires
 
