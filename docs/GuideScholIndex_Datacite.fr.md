@@ -2,6 +2,8 @@
 
 Datacite permet la création et la gestion d'identifiants persistants DOI (PID). Il intègre des services pour améliorer les flux de travail de recherche. Il facilite la découverte et la réutilisation des résultats et des ressources de recherche grâce à des métadonnées qui relient les résultats, les ressources de recherche, des échantillons et images aux données et aux prépublications.
 
+**Mis à jour :** *2026-12-20*
+
 
 ## DESCRIPTION DE L'INDEX
 | Element | Description |

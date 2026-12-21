@@ -2,6 +2,8 @@
 
 PubMed est une ressource gratuite facilitant la recherche et la consultation de la littérature biomédicale et des sciences de la vie, dans le but d'améliorer la santé, tant au niveau mondial qu'individuel. La base de données PubMed contient plus de 37 millions de références et de résumés d'articles biomédicaux. Elle ne comprend pas le texte intégral des articles de revues ; toutefois, des liens vers le texte intégral sont souvent disponibles lorsqu'il provient d'autres sources, telles que le site web de l'éditeur ou PubMed Central (PMC).
 
+**Mis à jour :** *2026-12-20*
+
 
 ## DESCRIPTION DE L'INDEX
 | Element | Description |

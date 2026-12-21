@@ -2,6 +2,8 @@
 
 Crossref est une organisation regroupant 19 000 membres issus de l'édition commerciale et institutionnelle. Son principal service consiste à relier les publications qui sont citées et qui en citent d'autres. Les éditeurs associés enregistrent un DOI Crossref et soumettent les métadonnées de leurs propres publications.
 
+**Mis à jour :** *2026-12-20*
+
 
 ## DESCRIPTION DE L'INDEX
 | Element | Description |

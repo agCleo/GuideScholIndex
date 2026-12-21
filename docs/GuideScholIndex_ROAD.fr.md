@@ -2,6 +2,8 @@
 
 ROAD offre un accès gratuit aux notices bibliographiques ISSN qui décrivent les ressources scientifiques en accès ouvert : revues, collections monographiques, actes de conférences, archives ouvertes et blogs scientifiques. Ces notices, créées par le réseau ISSN (93 centres nationaux dans le monde et le Centre international), sont enrichies par des informations extraites de bases de données d'indexation et de résumés, de répertoires (par exemple : DOAJ, Latindex, The Keepers Registry) et d'indicateurs de revues (par exemple, Scopus). ROAD n'accepte que les revues possédant un ISSN.
 
+**Mis à jour :** *2026-12-20*
+
 
 ## DESCRIPTION DE L'INDEX
 | Element | Description |

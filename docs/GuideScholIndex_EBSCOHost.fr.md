@@ -2,6 +2,8 @@
 
 EBSCO est un fournisseur de bases de données scientifiques, d'outils de gestion des abonnements et des acquisitions de revues et de collections électroniques, ainsi que de technologies documentaires et de livres numériques. Ses services s'adressent aux universités, aux établissements d'enseignement supérieur, aux hôpitaux, aux entreprises, aux administrations et aux bibliothèques publiques du monde entier. EBSCOHost est un service fermé donnant accès au texte intégral. Il inclut EBSCO eBook Collection, EBSCO Academic Collection et EBSCO eBook Open Access Collection. EBSCO Discovery Service (EDS) est un autre service fournissant des informations bibliographiques sur les publications. EBSCO propose également d'autres services, tels que AtoZ et Academic Search Ultimate. Bien qu'opérant principalement pour des institutions comme les bibliothèques et les universités, EBSCO travaille également directement avec des éditeurs de revues et de livres numériques.
 
+**Mis à jour :** *2026-12-20*
+
 
 ## DESCRIPTION DE L'INDEX
 | Element | Description |

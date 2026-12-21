@@ -2,6 +2,8 @@
 
 Index bibliographique en ligne affichant le texte intégral et les métadonnées de la littérature scientifique dans divers formats de publication et disciplines.
 
+**Mis à jour :** *2026-12-20*
+
 
 ## DESCRIPTION DE L'INDEX
 | Element | Description |

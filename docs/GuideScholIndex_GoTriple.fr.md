@@ -2,6 +2,8 @@
 
 GoTriple est une plateforme de découverte multilingue dédiée aux Sciences Humaines et Sociales (SHS). Elle offre un point d'accès unique pour la découverte et la réutilisation des ressources scientifiques pertinentes pour toutes les disciplines relevant du domaine des SHS : publications et données de recherche, descriptions de projets, profils d'auteurs et de chercheurs sont automatiquement importés depuis des agrégateurs et des fournisseurs de données, sémantiquement enrichis et liés dans la plateforme GoTriple.
 
+**Mis à jour :** *2026-12-20*
+
 
 ## DESCRIPTION DE L'INDEX
 | Element | Description |

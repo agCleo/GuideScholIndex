@@ -2,6 +2,8 @@
 
 Latindex est un système d'information en ligne régional pour les revues académiques d'Amérique latine, des Caraïbes, d'Espagne et du Portugal. Il propose un système d'information bibliographique accessible gratuitement. Il comprend : 1) un répertoire contenant un inventaire complet des revues scientifiques affichant les données bibliographiques essentielles de chaque titre ; 2) un catalogue présentant une sélection de revues répondant à des critères de qualité internationaux. Latindex donne également accès au texte intégral d'environ 3 000 articles dans son domaine.
 
+**Mis à jour :** *2026-12-20*
+
 
 ## DESCRIPTION DE L'INDEX
 | Element | Description |

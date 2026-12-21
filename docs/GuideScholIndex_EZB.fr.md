@@ -2,6 +2,8 @@
 
 La bibliothèque des revues électroniques EZB est un service de gestion collaborative des revues électroniques, regroupant plus de 660 bibliothèques et institutions de recherche participantes. EZB est un index bibliographique qui fournit des informations sur les licences de revues propres à chaque institution, ainsi que des détails sur la publication et les coûts associés.
 
+**Mis à jour :** *2026-12-20*
+
 
 ## DESCRIPTION DE L'INDEX
 | Element | Description |

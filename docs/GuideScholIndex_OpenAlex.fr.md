@@ -2,6 +2,8 @@
 
 Catalogue ouvert de travaux scientifiques (articles de revues, actes de conférences, livres et chapitres de livres, jeux de données et thèses), auteurs et institutions. Il inclut des liens entre ces travaux qui permettent de trouver des associations par différents moyens : revues, auteurs, affiliations institutionnelles, citations, concepts et financeurs.
 
+**Mis à jour :** *2026-12-20*
+
 
 ## DESCRIPTION DE L'INDEX
 | Element | Description |
