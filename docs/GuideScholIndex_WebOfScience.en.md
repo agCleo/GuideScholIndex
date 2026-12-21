@@ -2,6 +2,8 @@
 
 The Web of Science (WoS) is a paid-access platform that provides access to multiple databases that provide reference and citation data from academic journals, conference proceedings and other documents in various academic disciplines.
 
+**Last update:** *2026-12-20*
+
 
 ## SERVICE DESCRIPTION
 | Element | Description |

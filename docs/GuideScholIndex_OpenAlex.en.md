@@ -2,6 +2,8 @@
 
 Open catalog of scholarly works (journal articles, conference papers, books and book chapters, datasets, and theses), authors, institutions. It includes connections between these works, finding associations through things like journals, authors, institutional affiliations, citations, concepts, and funders.
 
+**Last update:** *2026-12-20*
+
 
 ## SERVICE DESCRIPTION
 | Element | Description |

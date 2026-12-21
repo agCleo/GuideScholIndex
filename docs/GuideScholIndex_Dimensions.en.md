@@ -2,6 +2,8 @@
 
 Dimensions is a database of abstracts and citations and of research grants, which links grants to resulting publications, clinical trials and patents. Dimension is part of Digital Science (or Digital Science & Research Solutions Ltd) - a technology company headquartered London, United Kingdom.
 
+**Last update:** *2026-12-20*
+
 
 ## SERVICE DESCRIPTION
 | Element | Description |

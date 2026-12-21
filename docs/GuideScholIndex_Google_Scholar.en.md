@@ -2,6 +2,8 @@
 
 Searchable bibliographic index that displays full text and metadata of scholarly literature across an array of publishing formats and disciplines.
 
+**Last update:** *2026-12-20*
+
 
 ## SERVICE DESCRIPTION
 | Element | Description |

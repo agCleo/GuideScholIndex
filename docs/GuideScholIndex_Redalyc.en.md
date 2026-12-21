@@ -2,6 +2,8 @@
 
 Diamond open access journal indexing service. Quality index and full-text repository for Diamond OA journals. As a technology provider, Redalyc supports publishers in adopting digital technology to increase their level of technical maturity and sustainability. One main aspect is, for example, the adoption of JATS XML, simplifying the processes for article submission and inclusion in the Redalyc indexing system. Based on JATS XML Redalyc provides additional services, such as visualising usage metrics, linked open data, and increasing the discoverability and reach of journals and their content.
 
+**Last update:** *2026-12-20*
+
 
 ## SERVICE DESCRIPTION
 | Element | Description |
@@ -9,7 +11,7 @@ Diamond open access journal indexing service. Quality index and full-text reposi
 | Name | Redalyc Scientific Information System |
 | Website | https://www.redalyc.org/ |
 | Owner | Universidad Aut?noma del Estado de M?xico |
-| Owner type | Public research organization  |
+| Owner type | Public research organization |
 | Owner country | Mexico |
 | Launch year | 2003 |
 | Scope | Any |
