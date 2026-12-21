@@ -2,6 +2,8 @@
 
 Le DOAJ (Directory of Open Access Journals) est un répertoire collaboratif de revues en libre accès à comité de lecture, gérée par DOAJ Fonden. Le DOAJ permet la diffusion gratuite des métadonnées des revues et des articles.
 
+**Mis à jour :** *2026-12-20*
+
 
 ## DESCRIPTION DE L'INDEX
 | Element | Description |
