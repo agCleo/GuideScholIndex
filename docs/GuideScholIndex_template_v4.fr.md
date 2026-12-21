@@ -1,7 +1,8 @@
-# Contenu du template
+# template_v4
 
-## INTRODUCTION
 Une brève description en 3 ou 4 lignes de l'index, de ses principales caractéristiques et fonctionnalités
+
+**Mis à jour :** *Date de dernière mise à jour*
 
 
 ## DESCRIPTION DE L'INDEX
