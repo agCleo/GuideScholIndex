@@ -2,6 +2,8 @@
 
 Semantic Scholar propose des outils de recherche et de découverte gratuits et utilisant l'IA, ainsi que des ressources ouvertes pour la communauté scientifique internationale. Il indexe plus de 200 millions d'articles scientifiques provenant de partenariats avec des éditeurs, de fournisseurs de données et d'exploration automatique du Web. Ses fonctionnalités d'IA permettent l'analyse des résumés et des citations.
 
+**Mis à jour :** *2026-12-20*
+
 
 ## DESCRIPTION DE L'INDEX
 | Element | Description |
