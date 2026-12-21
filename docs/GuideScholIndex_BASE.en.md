@@ -1,12 +1,12 @@
 # BASE
 
-Indexes the metadata of all kinds of academically relevant resources - journals, institutional repositories, digital collections etc. - which provide an OAI interface and use OAI-PMH for providing their contents. TEST
+Indexes the metadata of all kinds of academically relevant resources - journals, institutional repositories, digital collections etc. - which provide an OAI interface and use OAI-PMH for providing their contents.
 
 
 ## SERVICE DESCRIPTION
 | Element | Description |
 | :- | :- |
-| Name | BASE TEST |
+| Name | BASE |
 | Website | https://www.base-search.net/ |
 | Owner | Bielefeld University |
 | Owner type | Public research organization |
