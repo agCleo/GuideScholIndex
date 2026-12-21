@@ -2,6 +2,8 @@
 
 CORE (COnnecting REpositories) propose une base de données bibliographique complète de la littérature scientifique mondiale, collectant et indexant les contenus scientifiques issus d'entrepôts et de revues. Elle contient une vaste collection d'articles de recherche en texte intégral et en libre accès. CORE est un service à but non lucratif dédié au libre accès et l'un des signataires des "Principes pour des infrastructures scientifiques ouvertes".
 
+**Mis à jour :** *2026-12-20*
+
 
 ## DESCRIPTION DE L'INDEX
 | Element | Description |
