@@ -1,7 +1,8 @@
-# Template content
+# template_v4
 
-## INTRODUCTION
 A brief description in 3 or 4 lines of the index, its main characteristics and features
+
+**Last update:** *Date of last update*
 
 
 ## SERVICE DESCRIPTION
