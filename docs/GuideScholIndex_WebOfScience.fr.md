@@ -2,6 +2,8 @@
 
 Web of Science (WoS) est une plateforme payante qui donne accès à de multiples bases de données fournissant des statistiques de citation provenant de revues académiques, d'actes de conférences et d'autres documents dans diverses disciplines académiques.
 
+**Mis à jour :** *2026-12-20*
+
 
 ## DESCRIPTION DE L'INDEX
 | Element | Description |
@@ -10,7 +12,7 @@ Web of Science (WoS) est une plateforme payante qui donne accès à de multiples
 | Site web | https://www.webofscience.com/wos/woscc/basic-search  |
 | Propriétaire | Clarivate |
 | Type de propriétaire | Entreprise privée |
-| Pays du propriétaire | États-Unis/Royaume-Uni |
+| Pays du propriétaire | États-Unis / Royaume-Uni |
 | Date de lancement | 1956 avec l'Institute for Scientific Information, 1997 avec Clarivate |
 | Périmètre | Sciences de la vie, sciences biomédicales, ingénierie, sciences sociales, arts et lettres. |
 | Accès pour les utilisateurs | Frais d'abonnement |
