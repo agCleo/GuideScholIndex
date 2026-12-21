@@ -2,6 +2,8 @@
 
 ERIH PLUS est un index en ligne recensant les informations scientifiques des revues académiques en Sciences Humaines et Sociales (SHS), en privilégiant les revues de qualité publiées dans toutes les langues et tous les pays européens. ERIH PLUS soutient les politiques d'ouverture et de transparence des revues, conformément aux bonnes pratiques éditoriales. La curation garantit que le statut d'accès ouvert et la conformité au Plan S des revues sont clairement indiqués. ERIH PLUS propose également un index d'articles,  qui est un sous-ensemble SHS des collections de l'index Dimensions ne recensant que les articles possédant un DOI. Dimensions est une base de données multidisciplinaire qui rassemble plus de 140 millions de publications.
 
+**Mis à jour :** *2026-12-20*
+
 
 ## DESCRIPTION DE L'INDEX
 | Element | Description |
