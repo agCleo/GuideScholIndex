@@ -2,6 +2,8 @@
 
 Dimensions est une base de données contenant des résumés, des citations et des mentions de financement de projets scientifiques. Dimensions relie ces financements aux publications, essais cliniques et brevets qui en résultent. Dimensions fait partie de Digital Science (ou Digital Science & Research Solutions Ltd), une entreprise technologique basée à Londres, au Royaume-Uni.
 
+**Mis à jour :** *2026-12-20*
+
 
 ## DESCRIPTION DE L'INDEX
 | Element | Description |
