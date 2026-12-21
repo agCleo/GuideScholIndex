@@ -2,6 +2,8 @@
 
 The Electronic Journals Library (EZB) is a service for the collaborative management of electronic journals, with over 660 participating libraries and research institutions. The EZB is a bibliographic index that offers institution-specific journal license information, as well as details on publishing and publication costs, supporting researchers and librarians.
 
+**Last update:** *2026-12-20*
+
 
 ## SERVICE DESCRIPTION
 | Element | Description |
