@@ -2,6 +2,8 @@
 
 The Central and Eastern European Online Library (CEEOL) is a repository of full text indexed documents in the fields of Humanities and Social Science publications from and about Central and Eastern Europe.
 
+**Last update:** *2026-12-20*
+
 
 ## SERVICE DESCRIPTION
 | Element | Description |
