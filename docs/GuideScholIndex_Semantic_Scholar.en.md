@@ -2,6 +2,8 @@
 
 Semantic Scholar provides free, AI-driven search and discovery tools, and open resources for the global research community. It indexes over 200 million academic papers sourced from publisher partnerships, data providers, and web crawls. AI features allow to provide abstract and citation analysis.
 
+**Last update:** *2026-12-20*
+
 
 ## SERVICE DESCRIPTION
 | Element | Description |
