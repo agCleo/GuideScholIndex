@@ -13,6 +13,7 @@ Indexes the metadata of all kinds of academically relevant resources - journals,
 | Owner | Bielefeld University |
 | Owner type | Public research organization |
 | Owner country | Germany |
+| Owner ROR | https://ror.org/02hpadn98 |
 | Launch year | 2004 |
 | Scope | Any |
 | Access for index users | Free |
