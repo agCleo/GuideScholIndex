@@ -13,6 +13,7 @@ Latindex is a regional online information system for academic journals in Latin 
 | Owner | Network Latindex (coordination by National Autonomous University of Mexico UNAM; more than 20 institutions represented in the network) |
 | Owner type | Public non-profit organization |
 | Owner country | Mexico (coordination of the network) |
+| Owner ROR | unknown |
 | Launch year | 1997 |
 | Scope | Any fields published in Ibero-American region. |
 | Access for index users | Free |
