@@ -13,6 +13,7 @@ GoTriple est une plateforme de découverte multilingue dédiée aux Sciences Hum
 | Propriétaire | OPERAS RI |
 | Type de propriétaire | Organisation à but non lucratif |
 | Pays du propriétaire | Belgique |
+| ROR du propriétaire | https://ror.org/00rfexj26 |
 | Date de lancement | 2021 |
 | Périmètre | Sciences Humaines et Sociales |
 | Accès pour les utilisateurs | Gratuit |
