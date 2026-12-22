@@ -13,6 +13,7 @@ The Central and Eastern European Online Library (CEEOL) is a repository of full 
 | Owner | Central and Eastern European Online Library GmbH |
 | Owner type | Private company |
 | Owner country | Germany |
+| Owner ROR | unknown |
 | Launch year | 1999 |
 | Scope | Social Science and Humanities |
 | Access for index users | Open and closed access |
