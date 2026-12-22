@@ -13,6 +13,7 @@ ERIH PLUS est un index en ligne recensant les informations scientifiques des rev
 | Propriétaire | Ministère norvégien de l'Éducation et de la Recherche |
 | Type de propriétaire | Organisme de recherche public |
 | Pays du propriétaire | Norvège |
+| ROR du propriétaire | https://ror.org/03wv1cb14 |
 | Date de lancement | 2014 |
 | Périmètre | Sciences sociales et humaines |
 | Accès pour les utilisateurs | Gratuit |
