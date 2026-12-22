@@ -13,6 +13,7 @@ PubMed is a free resource supporting the search and retrieval of biomedical and 
 | Owner | US National library of Medecine (NLM) |
 | Owner type | Public research organization |
 | Owner country | USA |
+| Owner ROR | https://ror.org/0060t0j89 |
 | Launch year | 1996 |
 | Scope | Biomedecine and health, life sciences, behavioral sciences, chemical sciences and bioengineering |
 | Access for index users | Free |
