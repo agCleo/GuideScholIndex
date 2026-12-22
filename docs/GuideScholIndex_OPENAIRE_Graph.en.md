@@ -13,6 +13,7 @@ The OpenAIRE Graph is an open resource that aggregates a collection of research 
 | Owner | OpenAIRE AMKE |
 | Owner type | Non-profit Partnership (NPP) |
 | Owner country | EU (legal location Greece) |
+| Owner ROR | https://ror.org/019kf3481  |
 | Launch year | 2010 |
 | Scope | Any |
 | Access for index users | Free |
