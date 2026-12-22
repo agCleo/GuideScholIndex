@@ -13,6 +13,7 @@ ROAD offre un accès gratuit aux notices bibliographiques ISSN qui décrivent le
 | Propriétaire | Le Centre international d'enregistrement des publications en série - CIEPS, également connu sous le nom de ISSN International Centre |
 | Type de propriétaire | Organisation internationale à but non lucratif |
 | Pays du propriétaire | France |
+| ROR du propriétaire | https://ror.org/026ytr635 |
 | Date de lancement | Décembre 2013 |
 | Périmètre | Multidisciplinaire |
 | Accès pour les utilisateurs | Recherche simple et avancée gratuite<br>Abonnement requis pour les services supplémentaires |
