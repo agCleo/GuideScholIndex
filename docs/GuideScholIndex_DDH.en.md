@@ -13,6 +13,7 @@ The Diamond Discovery Hub (DDH) is one of the services of the European Diamond C
 | Owner | EDCH |
 | Owner type | Non-profit organization |
 | Owner country | EU |
+| Owner ROR | unknown |
 | Launch year | 2025 |
 | Scope | Diamond Open Access journals |
 | Access for index users | Free |
