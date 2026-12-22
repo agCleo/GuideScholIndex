@@ -13,6 +13,7 @@ Diamond open access journal indexing service. Quality index and full-text reposi
 | Owner | Universidad Aut?noma del Estado de M?xico |
 | Owner type | Public research organization |
 | Owner country | Mexico |
+| Owner ROR | https://ror.org/0079gpv38 |
 | Launch year | 2003 |
 | Scope | Any |
 | Access for index users | Free |
