@@ -13,6 +13,7 @@ La Central and Eastern European Online Library (CEEOL) est un entrepôt de publi
 | Propriétaire | Central and Eastern European Online Library GmbH |
 | Type de propriétaire | Entreprise privée |
 | Pays du propriétaire | Allemagne |
+| ROR du propriétaire | inconnu |
 | Date de lancement | 1999 |
 | Périmètre | Sciences sociales et humaines |
 | Accès pour les utilisateurs | Variable : accès ouvert et fermé |
