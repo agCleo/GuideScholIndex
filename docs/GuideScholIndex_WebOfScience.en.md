@@ -13,6 +13,7 @@ The Web of Science (WoS) is a paid-access platform that provides access to multi
 | Owner | Clarivate |
 | Owner type | Private company |
 | Owner country | USA / United Kingdom |
+| Owner ROR | https://ror.org/04fce1c40 |
 | Launch year | 1956 with Institute for Scientific Information, 1997 with Clarivate |
 | Scope | Life sciences, biomedical sciences, engineering, social sciences, arts & humanities. |
 | Access for index users | Subscription fee |
