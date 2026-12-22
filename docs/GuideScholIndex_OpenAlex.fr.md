@@ -13,6 +13,7 @@ Catalogue ouvert de travaux scientifiques (articles de revues, actes de confére
 | Propriétaire | OurResearch |
 | Type de propriétaire | Organisation à but non lucratif |
 | Pays du propriétaire | Canada |
+| ROR du propriétaire | https://ror.org/02nr0ka47 |
 | Date de lancement | 2022 |
 | Périmètre | Multidisciplinaire |
 | Accès pour les utilisateurs | Gratuit |
