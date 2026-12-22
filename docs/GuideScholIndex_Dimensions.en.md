@@ -13,6 +13,7 @@ Dimensions is a database of abstracts and citations and of research grants, whic
 | Owner | Digital Science & Research Solutions Ltd |
 | Owner type | Private company |
 | Owner country | United Kingdom |
+| Owner ROR | https://ror.org/02ktfc112 |
 | Launch year | 2018 |
 | Scope | Any |
 | Access for index users | Free for Dimensions (account needed)<br>Subscription fees for advanced functionalities (API access, etc.) |
