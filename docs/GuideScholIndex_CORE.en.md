@@ -10,9 +10,10 @@ CORE (COnnecting REpositories) provides a comprehensive bibliographic database o
 | :- | :- |
 | Name | CORE |
 | Website | https://core.ac.uk/ |
-| Owner | Knowledge Media Institute at the Open University |
+| Owner | CORE |
 | Owner type | Non-profit organization |
 | Owner country | United Kingdom |
+| Owner ROR | unknown |
 | Launch year | 2011 |
 | Scope | Any |
 | Access for index users | Free |

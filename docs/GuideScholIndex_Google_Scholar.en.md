@@ -13,6 +13,7 @@ Searchable bibliographic index that displays full text and metadata of scholarly
 | Owner | Google |
 | Owner type | Private company |
 | Owner country | USA |
+| Owner ROR | https://ror.org/00njsd438 |
 | Launch year | 2004 |
 | Scope | Any |
 | Access for index users | Free |

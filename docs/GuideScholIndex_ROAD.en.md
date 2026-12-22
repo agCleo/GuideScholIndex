@@ -13,6 +13,7 @@ ROAD provides a free access to those ISSN bibliographic records which describe s
 | Owner | The International Centre for the registration of serial publications - CIEPS, also known as the ISSN International Centre |
 | Owner type | Non-profit international organization |
 | Owner country | France |
+| Owner ROR | https://ror.org/026ytr635 |
 | Launch year | December 2013 |
 | Scope | Any |
 | Access for index users | Free for simple and advanced search <br>Subscription required for additional services |

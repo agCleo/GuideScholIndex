@@ -13,6 +13,7 @@ The Electronic Journals Library (EZB) is a service for the collaborative managem
 | Owner | University Library of Regensburg  |
 | Owner type | Public research organization |
 | Owner country | Germany |
+| Owner ROR | https://ror.org/01eezs655  |
 | Launch year | 1997 |
 | Scope | Any |
 | Access for index users | Free |

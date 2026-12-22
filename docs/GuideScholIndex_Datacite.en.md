@@ -13,6 +13,7 @@ Datacite enables the creation and management of DOI persistent identifiers (PIDs
 | Owner | DataCite - International Data Citation Initiative |
 | Owner type | Non-profit international organization |
 | Owner country | Germany |
+| Owner ROR | https://ror.org/04wxnsj81 |
 | Launch year | 2009 |
 | Scope | Any |
 | Access for index users | Free |

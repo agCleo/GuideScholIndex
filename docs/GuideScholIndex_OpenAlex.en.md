@@ -13,6 +13,7 @@ Open catalog of scholarly works (journal articles, conference papers, books and 
 | Owner | OurResearch |
 | Owner type | Non-profit organization |
 | Owner country | Canada |
+| Owner ROR | https://ror.org/02nr0ka47 |
 | Launch year | 2022 |
 | Scope | Any |
 | Access for index users | Free |
