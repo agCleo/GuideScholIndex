@@ -13,6 +13,7 @@ EBSCO is a provider of research databases, e-journal and e-package subscription 
 | Owner | EBSCO Industries Inc. |
 | Owner type | Private company |
 | Owner country | USA |
+| Owner ROR | https://ror.org/00dsy9f04  |
 | Launch year | EBSCO Information Services originated in 1984<br>1987 as EBSCO Publishing<br>since 2013 EBSCO Information Services |
 | Scope | Any |
 | Access for index users | Subscription fee |
