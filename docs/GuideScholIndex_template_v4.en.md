@@ -13,6 +13,7 @@ A brief description in 3 or 4 lines of the index, its main characteristics and f
 | Owner | Name of the company or institution that owns the  index |
 | Owner type | Type of the organization owning the index (Non profit organization, Public research organization, Non-profit Partnership (NPP), Private company) |
 | Owner country | Country where the index's owner is located |
+| Owner ROR | Research Organization Registry identifier |
 | Launch year | Launch year of the index (may be distinct from index home website) |
 | Scope | Index specific scope (scientific, geographic, access type, etc.) |
 | Access for index users | Conditions under which the users can access the service (Free, subscription fee, etc.) |
