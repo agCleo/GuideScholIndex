@@ -13,6 +13,7 @@ Le Diamond Discovery Hub (DDH) est l'un des services du European Diamond Capacit
 | Propriétaire | EDCH |
 | Type de propriétaire | Organisation à but non lucratif |
 | Pays du propriétaire | UE |
+| ROR du propriétaire | inconnu |
 | Date de lancement | 2025 |
 | Périmètre | Multidisciplinaire |
 | Accès pour les utilisateurs | Gratuit |
