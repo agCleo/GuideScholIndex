@@ -13,6 +13,7 @@ ERIH PLUS is an online index holding bibliographic information on academic journ
 | Owner | Norwegian Ministry of Education and Research |
 | Owner type | Public research organization |
 | Owner country | Norway |
+| Owner ROR | https://ror.org/03wv1cb14 |
 | Launch year | 2014 |
 | Scope | Social Science and Humanities |
 | Access for index users | Free |
