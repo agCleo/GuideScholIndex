@@ -13,6 +13,7 @@ Une brève description en 3 ou 4 lignes de l'index, de ses principales caractér
 | Propriétaire | Nom de la société ou de l'institution propriétaire de l'indice |
 | Type de propriétaire | Type d'organisation propriétaire de l'index (organisation à but non lucratif, organisme de recherche public, partenariat à but non lucratif (NPP), entreprise privée) |
 | Pays du propriétaire | Pays où se trouve le propriétaire de l'index |
+| ROR du propriétaire | Identifiant Research Organization Registry du propriétaire |
 | Date de lancement | Année de lancement de l'index (peut être différente de la page d'accueil de l'index) |
 | Périmètre | Périmètre spécifique de l'index (scientifique, géographique, type d'accès, etc.) |
 | Accès pour les utilisateurs | Conditions dans lesquelles les utilisateurs peuvent accéder au service (gratuit, abonnement, etc.) |
