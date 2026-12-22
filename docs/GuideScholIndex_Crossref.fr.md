@@ -13,6 +13,7 @@ Crossref est une organisation regroupant 19 000 membres issus de l'édition comm
 | Propriétaire | Publishers International Linking Association, Inc. (PILA) |
 | Type de propriétaire | Organisation internationale à but non lucratif |
 | Pays du propriétaire | USA |
+| ROR du propriétaire | https://ror.org/02twcfp32  |
 | Date de lancement | 2000 |
 | Périmètre | Multidisciplinaire |
 | Accès pour les utilisateurs | Gratuit |
