@@ -13,6 +13,7 @@ The DOAJ (Directory of Open Access Journals) is a community-curated list of peer
 | Owner | Infrastructure Services for Open Access |
 | Owner type | Non-profit organization |
 | Owner country | United Kingdom / Denmark |
+| Owner ROR | unknown |
 | Launch year | 2003 |
 | Scope | Any |
 | Access for index users | Free |
