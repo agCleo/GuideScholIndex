@@ -13,6 +13,7 @@ Dimensions est une base de données contenant des résumés, des citations et de
 | Propriétaire | Digital Science & Research Solutions Ltd |
 | Type de propriétaire | Entreprise privée |
 | Pays du propriétaire | Royaume-Uni |
+| ROR du propriétaire | https://ror.org/02ktfc112 |
 | Date de lancement | 2018 |
 | Périmètre | Multidisciplinaire |
 | Accès pour les utilisateurs | Gratuit pour Dimensions (compte requis)<br>Fonctionnalités avancées sur abonnement (accès API, etc.)  |

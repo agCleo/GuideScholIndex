@@ -13,6 +13,7 @@ EBSCO est un fournisseur de bases de données scientifiques, d'outils de gestion
 | Propriétaire | EBSCO Industries Inc. |
 | Type de propriétaire | Entreprise privée |
 | Pays du propriétaire | USA |
+| ROR du propriétaire | https://ror.org/00dsy9f04  |
 | Date de lancement | EBSCO Information Services a été fondée en 1984.<br>En 1987, l'entreprise est devenue EBSCO Publishing.<br>Depuis 2013, elle s'appelle EBSCO Information Services. |
 | Périmètre | Multidisciplinaire |
 | Accès pour les utilisateurs | Frais d'abonnement |

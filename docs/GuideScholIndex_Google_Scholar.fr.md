@@ -13,6 +13,7 @@ Index bibliographique en ligne affichant le texte intégral et les métadonnées
 | Propriétaire | Google |
 | Type de propriétaire | Entreprise privée |
 | Pays du propriétaire | USA |
+| ROR du propriétaire | https://ror.org/00njsd438  |
 | Date de lancement | 2004 |
 | Périmètre | Multidisciplinaire |
 | Accès pour les utilisateurs | Gratuit |

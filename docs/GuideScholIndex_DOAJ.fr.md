@@ -13,6 +13,7 @@ Le DOAJ (Directory of Open Access Journals) est un répertoire collaboratif de r
 | Propriétaire | Infrastructure Services for Open Access |
 | Type de propriétaire | Organisation à but non lucratif |
 | Pays du propriétaire | Royaume-Uni / Danemark |
+| ROR du propriétaire | https://ror.org/05amyt365 |
 | Date de lancement | 2003 |
 | Périmètre | Multidisciplinaire |
 | Accès pour les utilisateurs | Gratuit |

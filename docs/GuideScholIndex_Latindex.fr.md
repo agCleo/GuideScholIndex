@@ -13,6 +13,7 @@ Latindex est un système d'information en ligne régional pour les revues acadé
 | Propriétaire | Réseau Latindex (coordination par l'Université nationale autonome du Mexique UNAM ; plus de 20 institutions représentées dans le réseau) |
 | Type de propriétaire | Organisation publique à but non lucratif |
 | Pays du propriétaire | Mexique (coordination du réseau) |
+| ROR du propriétaire | inconnu |
 | Date de lancement | 1997 |
 | Périmètre | Tous les domaines publiés dans la région ibéro-américaine. |
 | Accès pour les utilisateurs | Gratuit |

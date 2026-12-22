@@ -13,6 +13,7 @@ PubMed est une ressource gratuite facilitant la recherche et la consultation de 
 | Propriétaire | US National library of Medecine (NLM) |
 | Type de propriétaire | Organisme de recherche public |
 | Pays du propriétaire | USA |
+| ROR du propriétaire | https://ror.org/0060t0j89 |
 | Date de lancement | 1996 |
 | Périmètre | Biomédecine et santé, sciences de la vie, sciences comportementales, sciences chimiques et bioingénierie |
 | Accès pour les utilisateurs | Gratuit |

@@ -13,6 +13,7 @@ Datacite permet la création et la gestion d'identifiants persistants DOI (PID).
 | Propriétaire | DataCite - International Data Citation Initiative |
 | Type de propriétaire | Organisation internationale à but non lucratif |
 | Pays du propriétaire | Allemagne |
+| ROR du propriétaire | https://ror.org/04wxnsj81 |
 | Date de lancement | 2009 |
 | Périmètre | Multidisciplinaire |
 | Accès pour les utilisateurs | Gratuit |

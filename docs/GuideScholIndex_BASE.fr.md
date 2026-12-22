@@ -13,6 +13,7 @@ BASE indexe les métadonnées de toutes sortes de ressources scientifiquement pe
 | Propriétaire | Université de Bielefeld |
 | Type de propriétaire | Organisme de recherche public |
 | Pays du propriétaire | Allemagne |
+| ROR du propriétaire | https://ror.org/02hpadn98 |
 | Date de lancement | 2004 |
 | Périmètre | Multidisciplinaire |
 | Accès pour les utilisateurs | Gratuit |

@@ -13,6 +13,7 @@ Semantic Scholar propose des outils de recherche et de découverte gratuits et u
 | Propriétaire | Allen Institute for Artificial Intelligence |
 | Type de propriétaire | Organisation de recherche à but non lucratif |
 | Pays du propriétaire | USA |
+| ROR du propriétaire | https://ror.org/05w520734 |
 | Date de lancement | 2015 |
 | Périmètre | Multidisciplinaire |
 | Accès pour les utilisateurs | Gratuit |

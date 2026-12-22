@@ -13,6 +13,7 @@ Base de données de résumés et de citations permettant de rechercher des artic
 | Propriétaire | Elsevier |
 | Type de propriétaire | Entreprise privée |
 | Pays du propriétaire | Pays-Bas |
+| ROR du propriétaire | https://ror.org/013fhv752 |
 | Date de lancement | 2004 |
 | Périmètre | Sciences de la vie, sciences biomédicales, ingénierie, sciences sociales, arts et lettres. |
 | Accès pour les utilisateurs | Frais d'abonnement |
