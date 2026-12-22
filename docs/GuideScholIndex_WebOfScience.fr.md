@@ -13,6 +13,7 @@ Web of Science (WoS) est une plateforme payante qui donne accès à de multiples
 | Propriétaire | Clarivate |
 | Type de propriétaire | Entreprise privée |
 | Pays du propriétaire | États-Unis / Royaume-Uni |
+| ROR du propriétaire | https://ror.org/04fce1c40 |
 | Date de lancement | 1956 avec l'Institute for Scientific Information, 1997 avec Clarivate |
 | Périmètre | Sciences de la vie, sciences biomédicales, ingénierie, sciences sociales, arts et lettres. |
 | Accès pour les utilisateurs | Frais d'abonnement |
