@@ -13,6 +13,7 @@ Le graphe OpenAIRE est une ressource ouverte qui agrège un ensemble de proprié
 | Propriétaire | OpenAIRE AMKE |
 | Type de propriétaire | Partenariat à but non lucratif (NPP) |
 | Pays du propriétaire | UE (siège social en Grèce) |
+| ROR du propriétaire | https://ror.org/019kf3481  |
 | Date de lancement | 2010 |
 | Périmètre | Multidisciplinaire |
 | Accès pour les utilisateurs | Gratuit |
