@@ -13,6 +13,7 @@ GoTriple is a multilingual discovery platform for the social sciences and humani
 | Owner | OPERAS RI |
 | Owner type | Non-profit organization |
 | Owner country | Belgium |
+| Owner ROR | https://ror.org/00rfexj26 |
 | Launch year | 2021 |
 | Scope | Social Sciences and Humanities |
 | Access for index users | Free |
