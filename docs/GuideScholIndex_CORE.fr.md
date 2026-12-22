@@ -13,6 +13,7 @@ CORE (COnnecting REpositories) propose une base de données bibliographique comp
 | Propriétaire | Knowledge Media Institute de l'Open University |
 | Type de propriétaire | Organisation à but non lucratif |
 | Pays du propriétaire | Royaume-Uni |
+| ROR du propriétaire | inconnu |
 | Date de lancement | 2011 |
 | Périmètre | Multidisciplinaire |
 | Accès pour les utilisateurs | Gratuit |
