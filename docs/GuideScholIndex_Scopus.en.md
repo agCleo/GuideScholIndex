@@ -13,6 +13,7 @@ Abstract and citation database which allows to search papers of peer-reviewed jo
 | Owner | Elsevier |
 | Owner type | Private company |
 | Owner country | Netherlands |
+| Owner ROR | https://ror.org/013fhv752 |
 | Launch year | 2004 |
 | Scope | Life sciences, biomedical sciences, engineering, social sciences, arts & humanities. |
 | Access for index users | Subscription fee |
