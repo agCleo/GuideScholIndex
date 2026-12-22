@@ -13,6 +13,7 @@ La bibliothèque des revues électroniques EZB est un service de gestion collabo
 | Propriétaire | Bibliothèque universitaire de Ratisbonne |
 | Type de propriétaire | Organisme de recherche public |
 | Pays du propriétaire | Allemagne |
+| ROR du propriétaire | https://ror.org/01eezs655  |
 | Date de lancement | 1997 |
 | Périmètre | Multidisciplinaire |
 | Accès pour les utilisateurs | Gratuit |
