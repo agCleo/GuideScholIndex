@@ -13,6 +13,7 @@ Service d'indexation de revues en accès ouvert diamant. Index de qualité et en
 | Propriétaire | Universidad Autónoma del Estado de México |
 | Type de propriétaire | Organisme de recherche public |
 | Pays du propriétaire | Mexique |
+| ROR du propriétaire | https://ror.org/0079gpv38 |
 | Date de lancement | 2003 |
 | Périmètre | Multidisciplinaire |
 | Accès pour les utilisateurs | Gratuit |
